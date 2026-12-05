@@ -31,6 +31,7 @@ Homepage = "https://github.com/emkay-voice/ovos-media-output-plugin-snapcast"
 Issues = "https://github.com/emkay-voice/ovos-media-output-plugin-snapcast/issues"
 "The speakers" = "https://github.com/emkay-voice/ovos-PHAL-plugin-media-output"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-media-output-plugin-snapcast/main/icon.png"
 
 [project.entry-points."opm.media.output"]
 snapcast = "ovos_media_output_plugin_snapcast:SnapcastOutputs"

@@ -1,10 +1,12 @@
-# ovos-media-output-plugin-snapcast
+# <img src='icon.png' card_color='#FFC107' width='50' height='50' style='vertical-align:bottom'/> ovos-media-output-plugin-snapcast
 
 A [Snapcast](https://github.com/badaix/snapcast) server's groups as the
 house's speakers, for
 [ovos-PHAL-plugin-media-output](https://github.com/emkay-voice/ovos-PHAL-plugin-media-output):
 "play Kim Larsen in the kitchen" on the Snapcast clients there – a Pi with a
 speaker, an old phone – in sync.
+
+Made for [Emkay](https://emkay.ai) Home, works on any OpenVoiceOS with the speakers plugin.
 
 ```
 pip install ovos-media-output-plugin-snapcast
@@ -37,6 +39,8 @@ and set the server's address on the page "Speakers", or in the manager's
 One source, one thing playing: playing in a second group sends the new music
 to both.
 
-## Part of Emkay
+## License
 
-Built for [Emkay](https://github.com/emkay-voice/emkay) Home, as plain OVOS.
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The Snapcast logo belongs to the Snapcast project. It is shown only to say what this plugin works with, taken from [Home Assistant's brands](https://github.com/home-assistant/brands); this plugin is not made or endorsed by them.
