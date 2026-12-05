@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Tests
         run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q git+https://github.com/emkay-voice/ovos-PHAL-plugin-media-output
           pip install -q -e ".[test]"
           pytest -q tests
