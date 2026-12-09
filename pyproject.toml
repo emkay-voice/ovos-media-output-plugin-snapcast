@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-media-output-plugin-snapcast"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Snapcast server's groups as the house's speakers for OpenVoiceOS (ovos-PHAL-plugin-media-output): \"play it in the kitchen\", in sync in one room or many"
 readme = "README.md"
 license = {text = "Apache-2.0"}

@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#FFC107' width='50' height='50' style='vertical-align:bottom'/> ovos-media-output-plugin-snapcast
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-media-output-plugin-snapcast/main/icon.png' card_color='#FFC107' width='50' height='50' style='vertical-align:bottom'/> ovos-media-output-plugin-snapcast
 
 A [Snapcast](https://github.com/badaix/snapcast) server's groups as the
 house's speakers, for
