@@ -39,6 +39,10 @@ and set the server's address on the page "Speakers", or in the manager's
 One source, one thing playing: playing in a second group sends the new music
 to both.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Smart home](https://github.com/orgs/emkay-voice/discussions/categories/smart-home) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
